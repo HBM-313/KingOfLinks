@@ -598,7 +598,7 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Tjseem/17Ytaki.html`
 - [x] `Tjseem/Main133.html`
 
-### Fatima — 66/85
+### Fatima — 69/85
 
 - [x] `Fatima/Main123.html`
 - [x] `Fatima/1Bedhah.html`
@@ -666,9 +666,9 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Fatima/15Wajedah/9Dinoori.html`
 - [x] `Fatima/15Wajedah/10Muttaqi.html`
 - [x] `Fatima/15Wajedah/11Nameeri.html`
-- [ ] `Fatima/15Wajedah/12Byoomi.html`
-- [ ] `Fatima/15Wajedah/13Snaani.html`
-- [ ] `Fatima/15Wajedah/14IbnAbielHadeed.html`
+- [x] `Fatima/15Wajedah/12Byoomi.html`
+- [x] `Fatima/15Wajedah/13Snaani.html`
+- [x] `Fatima/15Wajedah/14IbnAbielHadeed.html`
 - [ ] `Fatima/15Wajedah/15Shami.html`
 - [ ] `Fatima/15Wajedah/16Other.html`
 - [ ] `Fatima/16LamTothen/Main65.html`
