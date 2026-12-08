@@ -700,11 +700,11 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `RAG/10Brdzbah.html`
 - [x] `RAG/Main25.html`
 
-### Aqydatona — 0/183
+### Aqydatona — 3/183
 
-- [ ] `Aqydatona/1Wodooa.html`
-- [ ] `Aqydatona/2Adhaan.html`
-- [ ] `Aqydatona/3Slat.html`
+- [x] `Aqydatona/1Wodooa.html`
+- [x] `Aqydatona/2Adhaan.html`
+- [x] `Aqydatona/3Slat.html`
 - [ ] `Aqydatona/4Sjood/1Amamah.html`
 - [ ] `Aqydatona/4Sjood/2Itqa.html`
 - [ ] `Aqydatona/4Sjood/3Jbha.html`
