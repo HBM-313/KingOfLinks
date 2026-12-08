@@ -700,7 +700,7 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `RAG/10Brdzbah.html`
 - [x] `RAG/Main25.html`
 
-### Aqydatona — 36/183
+### Aqydatona — 39/183
 
 - [x] `Aqydatona/1Wodooa.html`
 - [x] `Aqydatona/2Adhaan.html`
@@ -738,9 +738,9 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Aqydatona/8ZQ/17Mhmood.html`
 - [x] `Aqydatona/8ZQ/18Khateeb.html`
 - [x] `Aqydatona/8ZQ/19Dhabi.html`
-- [ ] `Aqydatona/8ZQ/20Dhlan.html`
-- [ ] `Aqydatona/8ZQ/21Bkheet.html`
-- [ ] `Aqydatona/8ZQ/22Nbhani.html`
+- [x] `Aqydatona/8ZQ/20Dhlan.html`
+- [x] `Aqydatona/8ZQ/21Bkheet.html`
+- [x] `Aqydatona/8ZQ/22Nbhani.html`
 - [ ] `Aqydatona/8ZQ/23Other.html`
 - [ ] `Aqydatona/8ZQ/24ZQ.html`
 - [ ] `Aqydatona/8ZQ/25Redha.html`
