@@ -686,7 +686,7 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Fatima/18Shiah.html`
 - [x] `Fatima/19Qtal.html`
 
-### RAG — 8/11
+### RAG — 11/11
 
 - [x] `RAG/1Ftawi.html`
 - [x] `RAG/2Ardh.html`
@@ -696,9 +696,9 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `RAG/6Moosa.html`
 - [x] `RAG/7Waleed.html`
 - [x] `RAG/8Zbeeba.html`
-- [ ] `RAG/9Haml.html`
-- [ ] `RAG/10Brdzbah.html`
-- [ ] `RAG/Main25.html`
+- [x] `RAG/9Haml.html`
+- [x] `RAG/10Brdzbah.html`
+- [x] `RAG/Main25.html`
 
 ### Aqydatona — 0/183
 
