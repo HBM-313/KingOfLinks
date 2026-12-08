@@ -45,7 +45,7 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Abawalnabi/Main116.html`
 - [-] `Abawalnabi/TM.pdf`
 
-### Abdulmtalib — 9/12 (genverificeres mod original)
+### Abdulmtalib — 12/12 (genverificeres mod original)
 
 - [x] `Abdulmtalib/1.html`
 - [x] `Abdulmtalib/2.html`
@@ -56,9 +56,9 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Abdulmtalib/7.html`
 - [x] `Abdulmtalib/8.html`
 - [x] `Abdulmtalib/9.html`
-- [ ] `Abdulmtalib/10.html`
-- [ ] `Abdulmtalib/11.html`
-- [ ] `Abdulmtalib/Main117.html`
+- [x] `Abdulmtalib/10.html`
+- [x] `Abdulmtalib/11.html`
+- [x] `Abdulmtalib/Main117.html`
 
 ### Abutalib — 10/10 (genverificeres mod original)
 
