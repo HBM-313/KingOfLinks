@@ -686,16 +686,16 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Fatima/18Shiah.html`
 - [x] `Fatima/19Qtal.html`
 
-### RAG — 5/11
+### RAG — 8/11
 
 - [x] `RAG/1Ftawi.html`
 - [x] `RAG/2Ardh.html`
 - [x] `RAG/3Aysha.html`
 - [x] `RAG/4Gharaeb.html`
 - [x] `RAG/5Ibrahim.html`
-- [ ] `RAG/6Moosa.html`
-- [ ] `RAG/7Waleed.html`
-- [ ] `RAG/8Zbeeba.html`
+- [x] `RAG/6Moosa.html`
+- [x] `RAG/7Waleed.html`
+- [x] `RAG/8Zbeeba.html`
 - [ ] `RAG/9Haml.html`
 - [ ] `RAG/10Brdzbah.html`
 - [ ] `RAG/Main25.html`
