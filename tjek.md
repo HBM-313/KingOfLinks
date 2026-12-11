@@ -957,48 +957,48 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `SwR/20Teen/Main121.html`
 - [x] `SwR/Main118.html`
 
-### ImamHasan — 0/40
+### ImamHasan — 40/40
 
-- [ ] `ImamHasan/1Hob.html`
-- [ ] `ImamHasan/2Tdleel.html`
-- [ ] `ImamHasan/3Ryhana.html`
-- [ ] `ImamHasan/4Shabah.html`
-- [ ] `ImamHasan/5Syed/1IbnHanbal.html`
-- [ ] `ImamHasan/5Syed/2Trmethee.html`
-- [ ] `ImamHasan/5Syed/3II.html`
-- [ ] `ImamHasan/5Syed/4Hakim.html`
-- [ ] `ImamHasan/5Syed/5Hythami.html`
-- [ ] `ImamHasan/5Syed/6Nsaei.html`
-- [ ] `ImamHasan/5Syed/7IbnAbiShybah.html`
-- [ ] `ImamHasan/5Syed/8IbnHajar.html`
-- [ ] `ImamHasan/5Syed/9Tabarani.html`
-- [ ] `ImamHasan/5Syed/10Tabari.html`
-- [ ] `ImamHasan/5Syed/11Muttaqi.html`
-- [ ] `ImamHasan/5Syed/12Isbahani.html`
-- [ ] `ImamHasan/5Syed/13Ajori.html`
-- [ ] `ImamHasan/5Syed/14Ibnalerabi.html`
-- [ ] `ImamHasan/5Syed/15Ajlooni.html`
-- [ ] `ImamHasan/5Syed/16IbnAsaker.html`
-- [ ] `ImamHasan/5Syed/17Ibnodai.html`
-- [ ] `ImamHasan/5Syed/18Khateeb.html`
-- [ ] `ImamHasan/5Syed/19Qndoozi.html`
-- [ ] `ImamHasan/5Syed/20Other.html`
-- [ ] `ImamHasan/5Syed/Main85.html`
-- [ ] `ImamHasan/6Bnood.html`
-- [ ] `ImamHasan/7Mahda.html`
-- [ ] `ImamHasan/8Haqn.html`
-- [ ] `ImamHasan/9Jdar.html`
-- [ ] `ImamHasan/10Estshhadoh/1Hakim.html`
-- [ ] `ImamHasan/10Estshhadoh/2IbnAsaker.html`
-- [ ] `ImamHasan/10Estshhadoh/3IbnKatheer.html`
-- [ ] `ImamHasan/10Estshhadoh/4IbnelDmashqi.html`
-- [ ] `ImamHasan/10Estshhadoh/5Dynoori.html`
-- [ ] `ImamHasan/10Estshhadoh/6Isbahani.html`
-- [ ] `ImamHasan/10Estshhadoh/7Barri.html`
-- [ ] `ImamHasan/10Estshhadoh/8IbnAbielHadeed.html`
-- [ ] `ImamHasan/10Estshhadoh/9Other.html`
-- [ ] `ImamHasan/10Estshhadoh/Main83.html`
-- [ ] `ImamHasan/Main126.html`
+- [x] `ImamHasan/1Hob.html`
+- [x] `ImamHasan/2Tdleel.html`
+- [x] `ImamHasan/3Ryhana.html`
+- [x] `ImamHasan/4Shabah.html`
+- [x] `ImamHasan/5Syed/1IbnHanbal.html`
+- [x] `ImamHasan/5Syed/2Trmethee.html`
+- [x] `ImamHasan/5Syed/3II.html`
+- [x] `ImamHasan/5Syed/4Hakim.html`
+- [x] `ImamHasan/5Syed/5Hythami.html`
+- [x] `ImamHasan/5Syed/6Nsaei.html`
+- [x] `ImamHasan/5Syed/7IbnAbiShybah.html`
+- [x] `ImamHasan/5Syed/8IbnHajar.html`
+- [x] `ImamHasan/5Syed/9Tabarani.html`
+- [x] `ImamHasan/5Syed/10Tabari.html`
+- [x] `ImamHasan/5Syed/11Muttaqi.html`
+- [x] `ImamHasan/5Syed/12Isbahani.html`
+- [x] `ImamHasan/5Syed/13Ajori.html`
+- [x] `ImamHasan/5Syed/14Ibnalerabi.html`
+- [x] `ImamHasan/5Syed/15Ajlooni.html`
+- [x] `ImamHasan/5Syed/16IbnAsaker.html`
+- [x] `ImamHasan/5Syed/17Ibnodai.html`
+- [x] `ImamHasan/5Syed/18Khateeb.html`
+- [x] `ImamHasan/5Syed/19Qndoozi.html`
+- [x] `ImamHasan/5Syed/20Other.html`
+- [x] `ImamHasan/5Syed/Main85.html`
+- [x] `ImamHasan/6Bnood.html`
+- [x] `ImamHasan/7Mahda.html`
+- [x] `ImamHasan/8Haqn.html`
+- [x] `ImamHasan/9Jdar.html`
+- [x] `ImamHasan/10Estshhadoh/1Hakim.html`
+- [x] `ImamHasan/10Estshhadoh/2IbnAsaker.html`
+- [x] `ImamHasan/10Estshhadoh/3IbnKatheer.html`
+- [x] `ImamHasan/10Estshhadoh/4IbnelDmashqi.html`
+- [x] `ImamHasan/10Estshhadoh/5Dynoori.html`
+- [x] `ImamHasan/10Estshhadoh/6Isbahani.html`
+- [x] `ImamHasan/10Estshhadoh/7Barri.html`
+- [x] `ImamHasan/10Estshhadoh/8IbnAbielHadeed.html`
+- [x] `ImamHasan/10Estshhadoh/9Other.html`
+- [x] `ImamHasan/10Estshhadoh/Main83.html`
+- [x] `ImamHasan/Main126.html`
 
 ### ImamHussain — 0/78
 
