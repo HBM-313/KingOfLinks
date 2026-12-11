@@ -700,7 +700,7 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `RAG/10Brdzbah.html`
 - [x] `RAG/Main25.html`
 
-### Aqydatona — 102/183
+### Aqydatona — 132/183
 
 - [x] `Aqydatona/1Wodooa.html`
 - [x] `Aqydatona/2Adhaan.html`
@@ -804,36 +804,36 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Aqydatona/15Bkaa/2Ibrahim.html`
 - [x] `Aqydatona/15Bkaa/3Bnat.html`
 - [x] `Aqydatona/15Bkaa/4hmza.html`
-- [ ] `Aqydatona/15Bkaa/5Mdhon.html`
-- [ ] `Aqydatona/15Bkaa/6Saad2.html`
-- [ ] `Aqydatona/15Bkaa/7Zaid.html`
-- [ ] `Aqydatona/15Bkaa/8saad1.html`
-- [ ] `Aqydatona/15Bkaa/9Ynei.html`
-- [ ] `Aqydatona/15Bkaa/10Bkaa.html`
-- [ ] `Aqydatona/15Bkaa/11Fatima1.html`
-- [ ] `Aqydatona/15Bkaa/12Fatima2.html`
-- [ ] `Aqydatona/15Bkaa/13hussain.html`
-- [ ] `Aqydatona/15Bkaa/14Aysha.html`
-- [ ] `Aqydatona/15Bkaa/15Umfrwa.html`
-- [ ] `Aqydatona/15Bkaa/16Khlid.html`
-- [ ] `Aqydatona/15Bkaa/17Other.html`
-- [ ] `Aqydatona/15Bkaa/Main99.html`
-- [ ] `Aqydatona/16Half.html`
-- [ ] `Aqydatona/17Laen/1.html`
-- [ ] `Aqydatona/17Laen/2.html`
-- [ ] `Aqydatona/17Laen/3.html`
-- [ ] `Aqydatona/17Laen/4.html`
-- [ ] `Aqydatona/17Laen/5.html`
-- [ ] `Aqydatona/17Laen/6.html`
-- [ ] `Aqydatona/17Laen/7.html`
-- [ ] `Aqydatona/17Laen/8.html`
-- [ ] `Aqydatona/17Laen/9.html`
-- [ ] `Aqydatona/17Laen/10.html`
-- [ ] `Aqydatona/17Laen/11.html`
-- [ ] `Aqydatona/17Laen/12.html`
-- [ ] `Aqydatona/17Laen/13.html`
-- [ ] `Aqydatona/17Laen/14.html`
-- [ ] `Aqydatona/17Laen/15.html`
+- [x] `Aqydatona/15Bkaa/5Mdhon.html`
+- [x] `Aqydatona/15Bkaa/6Saad2.html`
+- [x] `Aqydatona/15Bkaa/7Zaid.html`
+- [x] `Aqydatona/15Bkaa/8saad1.html`
+- [x] `Aqydatona/15Bkaa/9Ynei.html`
+- [x] `Aqydatona/15Bkaa/10Bkaa.html`
+- [x] `Aqydatona/15Bkaa/11Fatima1.html`
+- [x] `Aqydatona/15Bkaa/12Fatima2.html`
+- [x] `Aqydatona/15Bkaa/13hussain.html`
+- [x] `Aqydatona/15Bkaa/14Aysha.html`
+- [x] `Aqydatona/15Bkaa/15Umfrwa.html`
+- [x] `Aqydatona/15Bkaa/16Khlid.html`
+- [x] `Aqydatona/15Bkaa/17Other.html`
+- [x] `Aqydatona/15Bkaa/Main99.html`
+- [x] `Aqydatona/16Half.html`
+- [x] `Aqydatona/17Laen/1.html`
+- [x] `Aqydatona/17Laen/2.html`
+- [x] `Aqydatona/17Laen/3.html`
+- [x] `Aqydatona/17Laen/4.html`
+- [x] `Aqydatona/17Laen/5.html`
+- [x] `Aqydatona/17Laen/6.html`
+- [x] `Aqydatona/17Laen/7.html`
+- [x] `Aqydatona/17Laen/8.html`
+- [x] `Aqydatona/17Laen/9.html`
+- [x] `Aqydatona/17Laen/10.html`
+- [x] `Aqydatona/17Laen/11.html`
+- [x] `Aqydatona/17Laen/12.html`
+- [x] `Aqydatona/17Laen/13.html`
+- [x] `Aqydatona/17Laen/14.html`
+- [x] `Aqydatona/17Laen/15.html`
 - [ ] `Aqydatona/17Laen/16.html`
 - [ ] `Aqydatona/17Laen/17.html`
 - [ ] `Aqydatona/17Laen/18.html`
