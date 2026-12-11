@@ -886,76 +886,76 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Aqydatona/18Khoms/Main120.html`
 - [x] `Aqydatona/Main43.html`
 
-### SwR — 0/68
+### SwR — 68/68
 
-- [ ] `SwR/1Rzyah/1Bokhari.html`
-- [ ] `SwR/1Rzyah/2Muslim.html`
-- [ ] `SwR/1Rzyah/3IbnHnbal.html`
-- [ ] `SwR/1Rzyah/4Nsaei.html`
-- [ ] `SwR/1Rzyah/5Hythami.html`
-- [ ] `SwR/1Rzyah/6IbnKatheer.html`
-- [ ] `SwR/1Rzyah/7IbnSaad.html`
-- [ ] `SwR/1Rzyah/8AbiYala.html`
-- [ ] `SwR/1Rzyah/9Snaani.html`
-- [ ] `SwR/1Rzyah/10Byhaqi.html`
-- [ ] `SwR/1Rzyah/11AbiOanah.html`
-- [ ] `SwR/1Rzyah/12IbnAbiElhadeed.html`
-- [ ] `SwR/1Rzyah/13BinTymyah.html`
-- [ ] `SwR/1Rzyah/14Other.html`
-- [ ] `SwR/1Rzyah/Main19.html`
-- [ ] `SwR/2Elaqah/1Ysloon.html`
-- [ ] `SwR/2Elaqah/2Slatkom.html`
-- [ ] `SwR/2Elaqah/3Slamkom.html`
-- [ ] `SwR/2Elaqah/4Malk.html`
-- [ ] `SwR/2Elaqah/5Ardh.html`
-- [ ] `SwR/2Elaqah/6Qleeb.html`
-- [ ] `SwR/2Elaqah/7Yjeeb.html`
-- [ ] `SwR/2Elaqah/8Khafq.html`
-- [ ] `SwR/2Elaqah/9Ardh.html`
-- [ ] `SwR/2Elaqah/10TThajab.html`
-- [ ] `SwR/2Elaqah/11Rad.html`
-- [ ] `SwR/2Elaqah/Main93.html`
-- [ ] `SwR/3Nekah.html`
-- [ ] `SwR/4Hdm.html`
-- [ ] `SwR/5Faris.html`
-- [ ] `SwR/6Hafs.html`
-- [ ] `SwR/7Djaal.html`
-- [ ] `SwR/8Meeta.html`
-- [ ] `SwR/9Ghloo.html`
-- [ ] `SwR/10Karamat.html`
-- [ ] `SwR/11Dbor.html`
-- [ ] `SwR/13Baz.html`
-- [ ] `SwR/14Tbki.html`
-- [ ] `SwR/15Bukhari.html`
-- [ ] `SwR/16Shamer.html`
-- [ ] `SwR/17Kazeb.html`
-- [ ] `SwR/18Salat.html`
-- [ ] `SwR/19Wkea.html`
-- [ ] `SwR/20Teen/1Istshfa.html`
-- [ ] `SwR/20Teen/2Sqoot.html`
-- [ ] `SwR/20Teen/3Torba/1IbnHanbal.html`
-- [ ] `SwR/20Teen/3Torba/2Hakim.html`
-- [ ] `SwR/20Teen/3Torba/3Hythami.html`
-- [ ] `SwR/20Teen/3Torba/4IbnHajar.html`
-- [ ] `SwR/20Teen/3Torba/5Dhabi.html`
-- [ ] `SwR/20Teen/3Torba/6Tabari.html`
-- [ ] `SwR/20Teen/3Torba/7Tbarani.html`
-- [ ] `SwR/20Teen/3Torba/8IbnAbiShaibah.html`
-- [ ] `SwR/20Teen/3Torba/9AbuYala.html`
-- [ ] `SwR/20Teen/3Torba/10IbnAbiAsim.html`
-- [ ] `SwR/20Teen/3Torba/11IbnKatheer.html`
-- [ ] `SwR/20Teen/3Torba/12Isbahani.html`
-- [ ] `SwR/20Teen/3Torba/13Byhaqi.html`
-- [ ] `SwR/20Teen/3Torba/14Muttaqi.html`
-- [ ] `SwR/20Teen/3Torba/15Ajori.html`
-- [ ] `SwR/20Teen/3Torba/16Almazi.html`
-- [ ] `SwR/20Teen/3Torba/17IbnAsaker.html`
-- [ ] `SwR/20Teen/3Torba/18AlSalhi.html`
-- [ ] `SwR/20Teen/3Torba/19Other.html`
-- [ ] `SwR/20Teen/3Torba/Main122.html`
-- [ ] `SwR/20Teen/4Hmosa.html`
-- [ ] `SwR/20Teen/Main121.html`
-- [ ] `SwR/Main118.html`
+- [x] `SwR/1Rzyah/1Bokhari.html`
+- [x] `SwR/1Rzyah/2Muslim.html`
+- [x] `SwR/1Rzyah/3IbnHnbal.html`
+- [x] `SwR/1Rzyah/4Nsaei.html`
+- [x] `SwR/1Rzyah/5Hythami.html`
+- [x] `SwR/1Rzyah/6IbnKatheer.html`
+- [x] `SwR/1Rzyah/7IbnSaad.html`
+- [x] `SwR/1Rzyah/8AbiYala.html`
+- [x] `SwR/1Rzyah/9Snaani.html`
+- [x] `SwR/1Rzyah/10Byhaqi.html`
+- [x] `SwR/1Rzyah/11AbiOanah.html`
+- [x] `SwR/1Rzyah/12IbnAbiElhadeed.html`
+- [x] `SwR/1Rzyah/13BinTymyah.html`
+- [x] `SwR/1Rzyah/14Other.html`
+- [x] `SwR/1Rzyah/Main19.html`
+- [x] `SwR/2Elaqah/1Ysloon.html`
+- [x] `SwR/2Elaqah/2Slatkom.html`
+- [x] `SwR/2Elaqah/3Slamkom.html`
+- [x] `SwR/2Elaqah/4Malk.html`
+- [x] `SwR/2Elaqah/5Ardh.html`
+- [x] `SwR/2Elaqah/6Qleeb.html`
+- [x] `SwR/2Elaqah/7Yjeeb.html`
+- [x] `SwR/2Elaqah/8Khafq.html`
+- [x] `SwR/2Elaqah/9Ardh.html`
+- [x] `SwR/2Elaqah/10TThajab.html`
+- [x] `SwR/2Elaqah/11Rad.html`
+- [x] `SwR/2Elaqah/Main93.html`
+- [x] `SwR/3Nekah.html`
+- [x] `SwR/4Hdm.html`
+- [x] `SwR/5Faris.html`
+- [x] `SwR/6Hafs.html`
+- [x] `SwR/7Djaal.html`
+- [x] `SwR/8Meeta.html`
+- [x] `SwR/9Ghloo.html`
+- [x] `SwR/10Karamat.html`
+- [x] `SwR/11Dbor.html`
+- [x] `SwR/13Baz.html`
+- [x] `SwR/14Tbki.html`
+- [x] `SwR/15Bukhari.html`
+- [x] `SwR/16Shamer.html`
+- [x] `SwR/17Kazeb.html`
+- [x] `SwR/18Salat.html`
+- [x] `SwR/19Wkea.html`
+- [x] `SwR/20Teen/1Istshfa.html`
+- [x] `SwR/20Teen/2Sqoot.html`
+- [x] `SwR/20Teen/3Torba/1IbnHanbal.html`
+- [x] `SwR/20Teen/3Torba/2Hakim.html`
+- [x] `SwR/20Teen/3Torba/3Hythami.html`
+- [x] `SwR/20Teen/3Torba/4IbnHajar.html`
+- [x] `SwR/20Teen/3Torba/5Dhabi.html`
+- [x] `SwR/20Teen/3Torba/6Tabari.html`
+- [x] `SwR/20Teen/3Torba/7Tbarani.html`
+- [x] `SwR/20Teen/3Torba/8IbnAbiShaibah.html`
+- [x] `SwR/20Teen/3Torba/9AbuYala.html`
+- [x] `SwR/20Teen/3Torba/10IbnAbiAsim.html`
+- [x] `SwR/20Teen/3Torba/11IbnKatheer.html`
+- [x] `SwR/20Teen/3Torba/12Isbahani.html`
+- [x] `SwR/20Teen/3Torba/13Byhaqi.html`
+- [x] `SwR/20Teen/3Torba/14Muttaqi.html`
+- [x] `SwR/20Teen/3Torba/15Ajori.html`
+- [x] `SwR/20Teen/3Torba/16Almazi.html`
+- [x] `SwR/20Teen/3Torba/17IbnAsaker.html`
+- [x] `SwR/20Teen/3Torba/18AlSalhi.html`
+- [x] `SwR/20Teen/3Torba/19Other.html`
+- [x] `SwR/20Teen/3Torba/Main122.html`
+- [x] `SwR/20Teen/4Hmosa.html`
+- [x] `SwR/20Teen/Main121.html`
+- [x] `SwR/Main118.html`
 
 ### ImamHasan — 0/40
 
