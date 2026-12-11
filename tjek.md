@@ -700,7 +700,7 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `RAG/10Brdzbah.html`
 - [x] `RAG/Main25.html`
 
-### Aqydatona — 132/183
+### Aqydatona — 183/183
 
 - [x] `Aqydatona/1Wodooa.html`
 - [x] `Aqydatona/2Adhaan.html`
@@ -834,57 +834,57 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Aqydatona/17Laen/13.html`
 - [x] `Aqydatona/17Laen/14.html`
 - [x] `Aqydatona/17Laen/15.html`
-- [ ] `Aqydatona/17Laen/16.html`
-- [ ] `Aqydatona/17Laen/17.html`
-- [ ] `Aqydatona/17Laen/18.html`
-- [ ] `Aqydatona/17Laen/19.html`
-- [ ] `Aqydatona/17Laen/20.html`
-- [ ] `Aqydatona/17Laen/21.html`
-- [ ] `Aqydatona/17Laen/22.html`
-- [ ] `Aqydatona/17Laen/23.html`
-- [ ] `Aqydatona/17Laen/24.html`
-- [ ] `Aqydatona/17Laen/25.html`
-- [ ] `Aqydatona/17Laen/26.html`
-- [ ] `Aqydatona/17Laen/27.html`
-- [ ] `Aqydatona/17Laen/28.html`
-- [ ] `Aqydatona/17Laen/29.html`
-- [ ] `Aqydatona/17Laen/30.html`
-- [ ] `Aqydatona/17Laen/31.html`
-- [ ] `Aqydatona/17Laen/32.html`
-- [ ] `Aqydatona/17Laen/33.html`
-- [ ] `Aqydatona/17Laen/34.html`
-- [ ] `Aqydatona/17Laen/35.html`
-- [ ] `Aqydatona/17Laen/36.html`
-- [ ] `Aqydatona/17Laen/37.html`
-- [ ] `Aqydatona/17Laen/38.html`
-- [ ] `Aqydatona/17Laen/39.html`
-- [ ] `Aqydatona/17Laen/40.html`
-- [ ] `Aqydatona/17Laen/41.html`
-- [ ] `Aqydatona/17Laen/42.html`
-- [ ] `Aqydatona/17Laen/43.html`
-- [ ] `Aqydatona/17Laen/44.html`
-- [ ] `Aqydatona/17Laen/45.html`
-- [ ] `Aqydatona/17Laen/46.html`
-- [ ] `Aqydatona/17Laen/47.html`
-- [ ] `Aqydatona/17Laen/48.html`
-- [ ] `Aqydatona/17Laen/49.html`
-- [ ] `Aqydatona/17Laen/50.html`
-- [ ] `Aqydatona/17Laen/51.html`
-- [ ] `Aqydatona/17Laen/52.html`
-- [ ] `Aqydatona/17Laen/53.html`
-- [ ] `Aqydatona/17Laen/54.html`
-- [ ] `Aqydatona/17Laen/55.html`
-- [ ] `Aqydatona/17Laen/56.html`
-- [ ] `Aqydatona/17Laen/57.html`
-- [ ] `Aqydatona/17Laen/58.html`
-- [ ] `Aqydatona/17Laen/Main110.html`
-- [ ] `Aqydatona/18Khoms/1.html`
-- [ ] `Aqydatona/18Khoms/2.html`
-- [ ] `Aqydatona/18Khoms/3.html`
-- [ ] `Aqydatona/18Khoms/4.html`
-- [ ] `Aqydatona/18Khoms/5.html`
-- [ ] `Aqydatona/18Khoms/Main120.html`
-- [ ] `Aqydatona/Main43.html`
+- [x] `Aqydatona/17Laen/16.html`
+- [x] `Aqydatona/17Laen/17.html`
+- [x] `Aqydatona/17Laen/18.html`
+- [x] `Aqydatona/17Laen/19.html`
+- [x] `Aqydatona/17Laen/20.html`
+- [x] `Aqydatona/17Laen/21.html`
+- [x] `Aqydatona/17Laen/22.html`
+- [x] `Aqydatona/17Laen/23.html`
+- [x] `Aqydatona/17Laen/24.html`
+- [x] `Aqydatona/17Laen/25.html`
+- [x] `Aqydatona/17Laen/26.html`
+- [x] `Aqydatona/17Laen/27.html`
+- [x] `Aqydatona/17Laen/28.html`
+- [x] `Aqydatona/17Laen/29.html`
+- [x] `Aqydatona/17Laen/30.html`
+- [x] `Aqydatona/17Laen/31.html`
+- [x] `Aqydatona/17Laen/32.html`
+- [x] `Aqydatona/17Laen/33.html`
+- [x] `Aqydatona/17Laen/34.html`
+- [x] `Aqydatona/17Laen/35.html`
+- [x] `Aqydatona/17Laen/36.html`
+- [x] `Aqydatona/17Laen/37.html`
+- [x] `Aqydatona/17Laen/38.html`
+- [x] `Aqydatona/17Laen/39.html`
+- [x] `Aqydatona/17Laen/40.html`
+- [x] `Aqydatona/17Laen/41.html`
+- [x] `Aqydatona/17Laen/42.html`
+- [x] `Aqydatona/17Laen/43.html`
+- [x] `Aqydatona/17Laen/44.html`
+- [x] `Aqydatona/17Laen/45.html`
+- [x] `Aqydatona/17Laen/46.html`
+- [x] `Aqydatona/17Laen/47.html`
+- [x] `Aqydatona/17Laen/48.html`
+- [x] `Aqydatona/17Laen/49.html`
+- [x] `Aqydatona/17Laen/50.html`
+- [x] `Aqydatona/17Laen/51.html`
+- [x] `Aqydatona/17Laen/52.html`
+- [x] `Aqydatona/17Laen/53.html`
+- [x] `Aqydatona/17Laen/54.html`
+- [x] `Aqydatona/17Laen/55.html`
+- [x] `Aqydatona/17Laen/56.html`
+- [x] `Aqydatona/17Laen/57.html`
+- [x] `Aqydatona/17Laen/58.html`
+- [x] `Aqydatona/17Laen/Main110.html`
+- [x] `Aqydatona/18Khoms/1.html`
+- [x] `Aqydatona/18Khoms/2.html`
+- [x] `Aqydatona/18Khoms/3.html`
+- [x] `Aqydatona/18Khoms/4.html`
+- [x] `Aqydatona/18Khoms/5.html`
+- [x] `Aqydatona/18Khoms/Main120.html`
+- [x] `Aqydatona/Main43.html`
 
 ### SwR — 0/68
 
