@@ -1121,53 +1121,53 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `ImamMahdi/9Wladah.html`
 - [x] `ImamMahdi/Main128.html`
 
-### Bhooth — 0/45
+### Bhooth — 45/45
 
-- [ ] `Bhooth/1Wetraty.html`
-- [ ] `Bhooth/2Wsunnaty.html`
-- [ ] `Bhooth/3Rejes.html`
-- [ ] `Bhooth/4Rwafedh.html`
-- [ ] `Bhooth/5Klbani/1.html`
-- [ ] `Bhooth/5Klbani/2.html`
-- [ ] `Bhooth/5Klbani/3.html`
-- [ ] `Bhooth/5Klbani/4.html`
-- [ ] `Bhooth/5Klbani/5.html`
-- [ ] `Bhooth/5Klbani/6.html`
-- [ ] `Bhooth/5Klbani/7.html`
-- [ ] `Bhooth/5Klbani/8.html`
-- [ ] `Bhooth/5Klbani/9.html`
-- [ ] `Bhooth/5Klbani/10.html`
-- [ ] `Bhooth/5Klbani/11.html`
-- [ ] `Bhooth/5Klbani/12.html`
-- [ ] `Bhooth/5Klbani/13.html`
-- [ ] `Bhooth/5Klbani/14.html`
-- [ ] `Bhooth/5Klbani/15.html`
-- [ ] `Bhooth/5Klbani/16.html`
-- [ ] `Bhooth/5Klbani/17.html`
-- [ ] `Bhooth/5Klbani/18.html`
-- [ ] `Bhooth/5Klbani/19.html`
-- [ ] `Bhooth/5Klbani/20.html`
-- [ ] `Bhooth/5Klbani/21.html`
-- [ ] `Bhooth/5Klbani/22.html`
-- [ ] `Bhooth/5Klbani/23.html`
-- [ ] `Bhooth/5Klbani/Main95.html`
-- [ ] `Bhooth/6AhlSonnah.html`
-- [ ] `Bhooth/7Arbaa.html`
-- [ ] `Bhooth/8Gaar.html`
-- [ ] `Bhooth/9Jaffar.html`
-- [ ] `Bhooth/10Kayfa.html`
-- [ ] `Bhooth/11Laban.html`
-- [ ] `Bhooth/12nkahmt.html`
-- [ ] `Bhooth/13Shia1.html`
-- [ ] `Bhooth/14Shia2.html`
-- [ ] `Bhooth/15UmKlthoom.html`
-- [ ] `Bhooth/16Fors.html`
-- [ ] `Bhooth/17Tsmyah.html`
-- [ ] `Bhooth/18Shabah.html`
-- [ ] `Bhooth/19Whabi.html`
-- [ ] `Bhooth/20Tkteef.html`
-- [ ] `Bhooth/21Dafa.html`
-- [ ] `Bhooth/Main20.html`
+- [x] `Bhooth/1Wetraty.html`
+- [x] `Bhooth/2Wsunnaty.html`
+- [x] `Bhooth/3Rejes.html`
+- [x] `Bhooth/4Rwafedh.html`
+- [x] `Bhooth/5Klbani/1.html`
+- [x] `Bhooth/5Klbani/2.html`
+- [x] `Bhooth/5Klbani/3.html`
+- [x] `Bhooth/5Klbani/4.html`
+- [x] `Bhooth/5Klbani/5.html`
+- [x] `Bhooth/5Klbani/6.html`
+- [x] `Bhooth/5Klbani/7.html`
+- [x] `Bhooth/5Klbani/8.html`
+- [x] `Bhooth/5Klbani/9.html`
+- [x] `Bhooth/5Klbani/10.html`
+- [x] `Bhooth/5Klbani/11.html`
+- [x] `Bhooth/5Klbani/12.html`
+- [x] `Bhooth/5Klbani/13.html`
+- [x] `Bhooth/5Klbani/14.html`
+- [x] `Bhooth/5Klbani/15.html`
+- [x] `Bhooth/5Klbani/16.html`
+- [x] `Bhooth/5Klbani/17.html`
+- [x] `Bhooth/5Klbani/18.html`
+- [x] `Bhooth/5Klbani/19.html`
+- [x] `Bhooth/5Klbani/20.html`
+- [x] `Bhooth/5Klbani/21.html`
+- [x] `Bhooth/5Klbani/22.html`
+- [x] `Bhooth/5Klbani/23.html`
+- [x] `Bhooth/5Klbani/Main95.html`
+- [x] `Bhooth/6AhlSonnah.html`
+- [x] `Bhooth/7Arbaa.html`
+- [x] `Bhooth/8Gaar.html`
+- [x] `Bhooth/9Jaffar.html`
+- [x] `Bhooth/10Kayfa.html`
+- [x] `Bhooth/11Laban.html`
+- [x] `Bhooth/12nkahmt.html`
+- [x] `Bhooth/13Shia1.html`
+- [x] `Bhooth/14Shia2.html`
+- [x] `Bhooth/15UmKlthoom.html`
+- [x] `Bhooth/16Fors.html`
+- [x] `Bhooth/17Tsmyah.html`
+- [x] `Bhooth/18Shabah.html`
+- [x] `Bhooth/19Whabi.html`
+- [x] `Bhooth/20Tkteef.html`
+- [x] `Bhooth/21Dafa.html`
+- [x] `Bhooth/Main20.html`
 
 ### ImamAli — 0/712
 
