@@ -1081,45 +1081,45 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `ImamHussain/13Ynsorh.html`
 - [x] `ImamHussain/Main127.html`
 
-### ImamMahdi — 0/37
+### ImamMahdi — 37/37
 
-- [ ] `ImamMahdi/1Mnkom.html`
-- [ ] `ImamMahdi/2Weld.html`
-- [ ] `ImamMahdi/3Mna/1IbnHanbal.html`
-- [ ] `ImamMahdi/3Mna/2IbnMajah.html`
-- [ ] `ImamMahdi/3Mna/3AbiDawood.html`
-- [ ] `ImamMahdi/3Mna/4Termedhi.html`
-- [ ] `ImamMahdi/3Mna/5Hakim.html`
-- [ ] `ImamMahdi/3Mna/6Hythmi.html`
-- [ ] `ImamMahdi/3Mna/7Albani.html`
-- [ ] `ImamMahdi/3Mna/8IbnTymyah.html`
-- [ ] `ImamMahdi/3Mna/9IbnAbiShybah.html`
-- [ ] `ImamMahdi/3Mna/10IbnHban.html`
-- [ ] `ImamMahdi/3Mna/11Isbahani.html`
-- [ ] `ImamMahdi/3Mna/12Muttaqi.html`
-- [ ] `ImamMahdi/3Mna/13Syooti.html`
-- [ ] `ImamMahdi/3Mna/14Tbarani.html`
-- [ ] `ImamMahdi/3Mna/15Mnawi.html`
-- [ ] `ImamMahdi/3Mna/16IbnEarabi.html`
-- [ ] `ImamMahdi/3Mna/17Bazzar.html`
-- [ ] `ImamMahdi/3Mna/18Byhaqi.html`
-- [ ] `ImamMahdi/3Mna/19Shami.html`
-- [ ] `ImamMahdi/3Mna/20Shashi.html`
-- [ ] `ImamMahdi/3Mna/21Khythamah.html`
-- [ ] `ImamMahdi/3Mna/22Dani.html`
-- [ ] `ImamMahdi/3Mna/23Al%20Maroozi.html`
-- [ ] `ImamMahdi/3Mna/24Ajlooni.html`
-- [ ] `ImamMahdi/3Mna/25Byoomi.html`
-- [ ] `ImamMahdi/3Mna/26Qndoozi.html`
-- [ ] `ImamMahdi/3Mna/27Other.html`
-- [ ] `ImamMahdi/3Mna/Main101.html`
-- [ ] `ImamMahdi/4Rayat.html`
-- [ ] `ImamMahdi/5Umati.html`
-- [ ] `ImamMahdi/6Other.html`
-- [ ] `ImamMahdi/7Khder.html`
-- [ ] `ImamMahdi/8RSH.html`
-- [ ] `ImamMahdi/9Wladah.html`
-- [ ] `ImamMahdi/Main128.html`
+- [x] `ImamMahdi/1Mnkom.html`
+- [x] `ImamMahdi/2Weld.html`
+- [x] `ImamMahdi/3Mna/1IbnHanbal.html`
+- [x] `ImamMahdi/3Mna/2IbnMajah.html`
+- [x] `ImamMahdi/3Mna/3AbiDawood.html`
+- [x] `ImamMahdi/3Mna/4Termedhi.html`
+- [x] `ImamMahdi/3Mna/5Hakim.html`
+- [x] `ImamMahdi/3Mna/6Hythmi.html`
+- [x] `ImamMahdi/3Mna/7Albani.html`
+- [x] `ImamMahdi/3Mna/8IbnTymyah.html`
+- [x] `ImamMahdi/3Mna/9IbnAbiShybah.html`
+- [x] `ImamMahdi/3Mna/10IbnHban.html`
+- [x] `ImamMahdi/3Mna/11Isbahani.html`
+- [x] `ImamMahdi/3Mna/12Muttaqi.html`
+- [x] `ImamMahdi/3Mna/13Syooti.html`
+- [x] `ImamMahdi/3Mna/14Tbarani.html`
+- [x] `ImamMahdi/3Mna/15Mnawi.html`
+- [x] `ImamMahdi/3Mna/16IbnEarabi.html`
+- [x] `ImamMahdi/3Mna/17Bazzar.html`
+- [x] `ImamMahdi/3Mna/18Byhaqi.html`
+- [x] `ImamMahdi/3Mna/19Shami.html`
+- [x] `ImamMahdi/3Mna/20Shashi.html`
+- [x] `ImamMahdi/3Mna/21Khythamah.html`
+- [x] `ImamMahdi/3Mna/22Dani.html`
+- [x] `ImamMahdi/3Mna/23Al%20Maroozi.html`
+- [x] `ImamMahdi/3Mna/24Ajlooni.html`
+- [x] `ImamMahdi/3Mna/25Byoomi.html`
+- [x] `ImamMahdi/3Mna/26Qndoozi.html`
+- [x] `ImamMahdi/3Mna/27Other.html`
+- [x] `ImamMahdi/3Mna/Main101.html`
+- [x] `ImamMahdi/4Rayat.html`
+- [x] `ImamMahdi/5Umati.html`
+- [x] `ImamMahdi/6Other.html`
+- [x] `ImamMahdi/7Khder.html`
+- [x] `ImamMahdi/8RSH.html`
+- [x] `ImamMahdi/9Wladah.html`
+- [x] `ImamMahdi/Main128.html`
 
 ### Bhooth — 0/45
 
