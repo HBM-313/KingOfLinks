@@ -537,3 +537,33 @@ img { max-width: 100%; height: auto; border-radius: var(--radius); }
 .menu-item .col-num { text-align: center; color: var(--ink-faint); font-size: .88rem; width: 46px; flex: none; }
 .menu-item .col-topic { flex: 1; color: var(--maroon); font-size: 1.0rem; font-weight: 500; }
 @media (max-width: 680px) { .menu-list { padding: 14px 14px 24px; } }
+
+/* Edge padding for direct page content */
+.page-wrap > .source-count {
+  padding: 10px 24px 14px;
+  text-align: right;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+.page-wrap > .hadith-block {
+  margin-left: 24px;
+  margin-right: 24px;
+}
+.hadith-block > .book-title {
+  padding: 8px 16px 2px;
+  background: var(--book-bg);
+}
+.hadith-block > .chapter-info {
+  padding: 0 16px 8px;
+  background: var(--book-bg);
+  border-bottom: 1px solid var(--border-light);
+}
+.hadith-block > .book-title:not(:has(+ .chapter-info)) {
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-light);
+}
+@media (max-width: 680px) {
+  .page-wrap > .source-count { padding: 8px 14px 12px; }
+  .page-wrap > .hadith-block { margin-left: 14px; margin-right: 14px; }
+}
+.hadith-block > .hadith-number { margin-right: 16px; margin-top: 8px; }
