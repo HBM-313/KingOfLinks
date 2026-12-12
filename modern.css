@@ -496,3 +496,17 @@ img { max-width: 100%; height: auto; border-radius: var(--radius); }
   .narrator-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .narrator-card { padding: 14px; }
 }
+
+/* ── Menu list (forslag, endnu ikke i repoet) ─────────────────── */
+.menu-list { padding: 20px 24px 32px; }
+.menu-item {
+  display: flex; align-items: center; gap: 14px;
+  padding: 9px 14px; border: 1px solid var(--border-light);
+  text-decoration: none; background: #fff;
+}
+.menu-item + .menu-item { border-top: none; }
+.menu-item:nth-child(even) { background: #faf4ec; }
+.menu-item:hover { background: #fdf0d8; }
+.menu-item .col-num { text-align: center; color: var(--ink-faint); font-size: .88rem; width: 46px; flex: none; }
+.menu-item .col-topic { flex: 1; color: var(--maroon); font-size: 1.0rem; font-weight: 500; }
+@media (max-width: 680px) { .menu-list { padding: 14px 14px 24px; } }
