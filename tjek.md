@@ -1169,7 +1169,7 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Bhooth/21Dafa.html`
 - [x] `Bhooth/Main20.html`
 
-### ImamAli — 264/712
+### ImamAli — 275/712
 
 - [x] `ImamAli/1AlAyat/1Ttheer/1BM.html`
 - [x] `ImamAli/1AlAyat/1Ttheer/2IbnHanbal.html`
@@ -1435,17 +1435,17 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `ImamAli/2Mwlah/48Other.html`
 - [x] `ImamAli/2Mwlah/49Shiah.html`
 - [x] `ImamAli/2Mwlah/Main24.html`
-- [ ] `ImamAli/3Malhaq/1Hakim.html`
-- [ ] `ImamAli/3Malhaq/2Hythami.html`
-- [ ] `ImamAli/3Malhaq/3Tabarani.html`
-- [ ] `ImamAli/3Malhaq/4IbnHajar.html`
-- [ ] `ImamAli/3Malhaq/5IbnAsaker.html`
-- [ ] `ImamAli/3Malhaq/6Ajori.html`
-- [ ] `ImamAli/3Malhaq/7Iskafi.html`
-- [ ] `ImamAli/3Malhaq/8Koofi.html`
-- [ ] `ImamAli/3Malhaq/9IbnAbielHadeed.html`
-- [ ] `ImamAli/3Malhaq/10Other.html`
-- [ ] `ImamAli/3Malhaq/Main68.html`
+- [x] `ImamAli/3Malhaq/1Hakim.html`
+- [x] `ImamAli/3Malhaq/2Hythami.html`
+- [x] `ImamAli/3Malhaq/3Tabarani.html`
+- [x] `ImamAli/3Malhaq/4IbnHajar.html`
+- [x] `ImamAli/3Malhaq/5IbnAsaker.html`
+- [x] `ImamAli/3Malhaq/6Ajori.html`
+- [x] `ImamAli/3Malhaq/7Iskafi.html`
+- [x] `ImamAli/3Malhaq/8Koofi.html`
+- [x] `ImamAli/3Malhaq/9IbnAbielHadeed.html`
+- [x] `ImamAli/3Malhaq/10Other.html`
+- [x] `ImamAli/3Malhaq/Main68.html`
 - [ ] `ImamAli/4MalQran/1IbnHanbal.html`
 - [ ] `ImamAli/4MalQran/2Hakim.html`
 - [ ] `ImamAli/4MalQran/3Hythami.html`
