@@ -162,6 +162,33 @@ body {
 /* ── Article Body ───────────────────────────────────────────────── */
 .article-body { padding: 20px 24px 32px; }
 
+/* Essay / بحث pages: one continuous article column, no per-paragraph boxes */
+.article-essay {
+  padding: 28px 44px 44px;
+  direction: rtl;
+  text-align: right;
+}
+.article-essay p {
+  font-size: 1.06rem;
+  line-height: 2.05;
+  color: var(--ink);
+  margin: 0 0 1.05em;
+  overflow-wrap: break-word;
+}
+.article-essay p:last-child { margin-bottom: 0; }
+.article-essay a {
+  color: var(--maroon);
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 3px;
+}
+.article-essay a:hover { color: var(--maroon-light); }
+.article-essay a[href^="#"] { font-size: .82em; font-weight: 600; }
+@media (max-width: 640px) {
+  .article-essay { padding: 20px 18px 32px; }
+  .article-essay p { font-size: 1rem; line-height: 1.95; }
+}
+
 
 
 /* ── Page intro / top banner ────────────────────────────────────── */
