@@ -1169,7 +1169,7 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Bhooth/21Dafa.html`
 - [x] `Bhooth/Main20.html`
 
-### ImamAli — 275/712
+### ImamAli — 295/712
 
 - [x] `ImamAli/1AlAyat/1Ttheer/1BM.html`
 - [x] `ImamAli/1AlAyat/1Ttheer/2IbnHanbal.html`
@@ -1446,26 +1446,26 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `ImamAli/3Malhaq/9IbnAbielHadeed.html`
 - [x] `ImamAli/3Malhaq/10Other.html`
 - [x] `ImamAli/3Malhaq/Main68.html`
-- [ ] `ImamAli/4MalQran/1IbnHanbal.html`
-- [ ] `ImamAli/4MalQran/2Hakim.html`
-- [ ] `ImamAli/4MalQran/3Hythami.html`
-- [ ] `ImamAli/4MalQran/4Tabarani.html`
-- [ ] `ImamAli/4MalQran/5Byhaqi.html`
-- [ ] `ImamAli/4MalQran/6NI.html`
-- [ ] `ImamAli/4MalQran/7IbnKatheer.html`
-- [ ] `ImamAli/4MalQran/8IbnelAtheer.html`
-- [ ] `ImamAli/4MalQran/9Muttaqi.html`
-- [ ] `ImamAli/4MalQran/10Tahawi.html`
-- [ ] `ImamAli/4MalQran/11IbnAsaker.html`
-- [ ] `ImamAli/4MalQran/12IbnOdai.html`
-- [ ] `ImamAli/4MalQran/13Shami.html`
-- [ ] `ImamAli/4MalQran/14Isbahani.html`
-- [ ] `ImamAli/4MalQran/15IbnAbielHadeed.html`
-- [ ] `ImamAli/4MalQran/16Khwarzmi.html`
-- [ ] `ImamAli/4MalQran/17Zrindi.html`
-- [ ] `ImamAli/4MalQran/18Qndoozi.html`
-- [ ] `ImamAli/4MalQran/19Other.html`
-- [ ] `ImamAli/4MalQran/Main69.html`
+- [x] `ImamAli/4MalQran/1IbnHanbal.html`
+- [x] `ImamAli/4MalQran/2Hakim.html`
+- [x] `ImamAli/4MalQran/3Hythami.html`
+- [x] `ImamAli/4MalQran/4Tabarani.html`
+- [x] `ImamAli/4MalQran/5Byhaqi.html`
+- [x] `ImamAli/4MalQran/6NI.html`
+- [x] `ImamAli/4MalQran/7IbnKatheer.html`
+- [x] `ImamAli/4MalQran/8IbnelAtheer.html`
+- [x] `ImamAli/4MalQran/9Muttaqi.html`
+- [x] `ImamAli/4MalQran/10Tahawi.html`
+- [x] `ImamAli/4MalQran/11IbnAsaker.html`
+- [x] `ImamAli/4MalQran/12IbnOdai.html`
+- [x] `ImamAli/4MalQran/13Shami.html`
+- [x] `ImamAli/4MalQran/14Isbahani.html`
+- [x] `ImamAli/4MalQran/15IbnAbielHadeed.html`
+- [x] `ImamAli/4MalQran/16Khwarzmi.html`
+- [x] `ImamAli/4MalQran/17Zrindi.html`
+- [x] `ImamAli/4MalQran/18Qndoozi.html`
+- [x] `ImamAli/4MalQran/19Other.html`
+- [x] `ImamAli/4MalQran/Main69.html`
 - [ ] `ImamAli/5Siddiq/1IH.html`
 - [ ] `ImamAli/5Siddiq/2Majah.html`
 - [ ] `ImamAli/5Siddiq/3HH.html`
