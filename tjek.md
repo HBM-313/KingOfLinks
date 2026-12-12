@@ -1169,222 +1169,222 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Bhooth/21Dafa.html`
 - [x] `Bhooth/Main20.html`
 
-### ImamAli — 0/712
+### ImamAli — 214/712
 
-- [ ] `ImamAli/1AlAyat/1Ttheer/1BM.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/2IbnHanbal.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/3Trmidhee.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/4Nesaei.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/5Byhaqi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/6IbnHebban.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/7Hakim.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/8Hythami.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/9IbnHajar.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/10Dhhabi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/11IbnAtheer.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/12Shami.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/13IbnAbiShaybah.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/14IbnKatheer.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/15Qrtobi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/16Syooti.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/17Tabari.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/18Tabarani.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/19IbnAsaker.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/20Hasakani.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/21Mossalhy.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/22Isbahani.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/23Mazzi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/24Ajori.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/25Qdamah.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/26Tahawi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/27Shwkani.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/28Baghdadi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/29IbnAlErabi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/30Doolabi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/31IbnOdai.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/32Oqylee.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/33IbnAbdelBer.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/34IbnDmshqi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/35Ayoob.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/36Byoomi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/37IbnAbielHadeed.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/38Zrindi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/39Qndoozi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/40Khwarzmi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/41Wahedi.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/42Other.html`
-- [ ] `ImamAli/1AlAyat/1Ttheer/Main66.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/1Bokhari.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/2IT.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/3Hakim.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/4Hythami.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/5Qrtobi.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/6Syooti.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/7Tabari.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/8IbnKatheer.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/9Shwkani.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/10Tabarani.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/11Byhaqi.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/12Mannawi.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/13IbnSaad.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/14Hasakani.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/15Byoomi.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/16Nahas.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/17Mqreezi.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/18Qndoozi.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/19Zrindi.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/20Other.html`
-- [ ] `ImamAli/1AlAyat/2Qorba/Main57.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/1MI.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/2Termedhee.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/3Hakim.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/4IbnHajar.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/5IbnKatheer.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/6Syooti.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/7Tabari.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/8AlRazi.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/9Shwkani.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/10Isbahani.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/11Ajori.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/12Hasakani.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/13Qndoozi.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/14Byoomi.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/15Wahdi.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/16Other.html`
-- [ ] `ImamAli/1AlAyat/3Mbahala/Main67.html`
-- [ ] `ImamAli/1AlAyat/4Mondher/1Syooti.html`
-- [ ] `ImamAli/1AlAyat/4Mondher/2Tabari.html`
-- [ ] `ImamAli/1AlAyat/4Mondher/3Tbarani.html`
-- [ ] `ImamAli/1AlAyat/4Mondher/4IbnAsaker.html`
-- [ ] `ImamAli/1AlAyat/4Mondher/5IbnErabi.html`
-- [ ] `ImamAli/1AlAyat/4Mondher/6Hsakani.html`
-- [ ] `ImamAli/1AlAyat/4Mondher/7Qndoozi.html`
-- [ ] `ImamAli/1AlAyat/4Mondher/8Other.html`
-- [ ] `ImamAli/1AlAyat/4Mondher/Main45.html`
-- [ ] `ImamAli/1AlAyat/5Wander/1IbnHanbal.html`
-- [ ] `ImamAli/1AlAyat/5Wander/2Muttaqi.html`
-- [ ] `ImamAli/1AlAyat/5Wander/3Tabari.html`
-- [ ] `ImamAli/1AlAyat/5Wander/4IbnKatheer.html`
-- [ ] `ImamAli/1AlAyat/5Wander/5Hythami.html`
-- [ ] `ImamAli/1AlAyat/5Wander/6IbnelDmashqi.html`
-- [ ] `ImamAli/1AlAyat/5Wander/7IbnBtreeq.html`
-- [ ] `ImamAli/1AlAyat/5Wander/8Qndoozi.html`
-- [ ] `ImamAli/1AlAyat/5Wander/9Hsakani.html`
-- [ ] `ImamAli/1AlAyat/5Wander/10Other.html`
-- [ ] `ImamAli/1AlAyat/5Wander/Main47.html`
-- [ ] `ImamAli/1AlAyat/6Motasadiq/1Tabari.html`
-- [ ] `ImamAli/1AlAyat/6Motasadiq/2Syooti.html`
-- [ ] `ImamAli/1AlAyat/6Motasadiq/3IbnKatheer.html`
-- [ ] `ImamAli/1AlAyat/6Motasadiq/4Qrtobi.html`
-- [ ] `ImamAli/1AlAyat/6Motasadiq/5IbnAbiHatam.html`
-- [ ] `ImamAli/1AlAyat/6Motasadiq/6Other.html`
-- [ ] `ImamAli/1AlAyat/6Motasadiq/Main46.html`
-- [ ] `ImamAli/1AlAyat/7Khair/1Tabari.html`
-- [ ] `ImamAli/1AlAyat/7Khair/2Syooti.html`
-- [ ] `ImamAli/1AlAyat/7Khair/3Aaloosi.html`
-- [ ] `ImamAli/1AlAyat/7Khair/4Shwkani.html`
-- [ ] `ImamAli/1AlAyat/7Khair/5IbnHajar.html`
-- [ ] `ImamAli/1AlAyat/7Khair/6IbnAsaker.html`
-- [ ] `ImamAli/1AlAyat/7Khair/7Qndoozi.html`
-- [ ] `ImamAli/1AlAyat/7Khair/8Khawarzmi.html`
-- [ ] `ImamAli/1AlAyat/7Khair/9Hsakani.html`
-- [ ] `ImamAli/1AlAyat/7Khair/10Other.html`
-- [ ] `ImamAli/1AlAyat/7Khair/Main38.html`
-- [ ] `ImamAli/1AlAyat/8Balegh.html`
-- [ ] `ImamAli/1AlAyat/9Akmalt.html`
-- [ ] `ImamAli/1AlAyat/10Sabqoon.html`
-- [ ] `ImamAli/1AlAyat/11Yshri/1IbnHanbal.html`
-- [ ] `ImamAli/1AlAyat/11Yshri/2Hakim.html`
-- [ ] `ImamAli/1AlAyat/11Yshri/3HT.html`
-- [ ] `ImamAli/1AlAyat/11Yshri/4IbnelDmashqi.html`
-- [ ] `ImamAli/1AlAyat/11Yshri/5Hsakani.html`
-- [ ] `ImamAli/1AlAyat/11Yshri/6IbnAbiElhadeed.html`
-- [ ] `ImamAli/1AlAyat/11Yshri/7Other.html`
-- [ ] `ImamAli/1AlAyat/11Yshri/Main51.html`
-- [ ] `ImamAli/1AlAyat/12Ystoon/1Syooti.html`
-- [ ] `ImamAli/1AlAyat/12Ystoon/2Tabari.html`
-- [ ] `ImamAli/1AlAyat/12Ystoon/3IbnAsaker.html`
-- [ ] `ImamAli/1AlAyat/12Ystoon/4Mazzi.html`
-- [ ] `ImamAli/1AlAyat/12Ystoon/5IbnelDmashqi.html`
-- [ ] `ImamAli/1AlAyat/12Ystoon/6Hasakani.html`
-- [ ] `ImamAli/1AlAyat/12Ystoon/7IbnAbiElhadeed.html`
-- [ ] `ImamAli/1AlAyat/12Ystoon/8Other.html`
-- [ ] `ImamAli/1AlAyat/12Ystoon/Main52.html`
-- [ ] `ImamAli/1AlAyat/13Ehtada.html`
-- [ ] `ImamAli/1AlAyat/14Zekr.html`
-- [ ] `ImamAli/1AlAyat/15Sadeqeen.html`
-- [ ] `ImamAli/1AlAyat/16Wqfohom.html`
-- [ ] `ImamAli/1AlAyat/17Khsman.html`
-- [ ] `ImamAli/1AlAyat/18Othon/1Syooti.html`
-- [ ] `ImamAli/1AlAyat/18Othon/2Tabari.html`
-- [ ] `ImamAli/1AlAyat/18Othon/3IbnKatheer.html`
-- [ ] `ImamAli/1AlAyat/18Othon/4Qrtobi.html`
-- [ ] `ImamAli/1AlAyat/18Othon/5Shwkani.html`
-- [ ] `ImamAli/1AlAyat/18Othon/6Muttaqi.html`
-- [ ] `ImamAli/1AlAyat/18Othon/7IbnAsaker.html`
-- [ ] `ImamAli/1AlAyat/18Othon/8Asbahani.html`
-- [ ] `ImamAli/1AlAyat/18Othon/9Hsakani.html`
-- [ ] `ImamAli/1AlAyat/18Othon/10Khwarzmi.html`
-- [ ] `ImamAli/1AlAyat/18Othon/11Qndoozi.html`
-- [ ] `ImamAli/1AlAyat/18Othon/12Other.html`
-- [ ] `ImamAli/1AlAyat/18Othon/Main54.html`
-- [ ] `ImamAli/1AlAyat/19Elm.html`
-- [ ] `ImamAli/1AlAyat/20Sqayah/1Syooti.html`
-- [ ] `ImamAli/1AlAyat/20Sqayah/2IbnKatheer.html`
-- [ ] `ImamAli/1AlAyat/20Sqayah/3Tbari.html`
-- [ ] `ImamAli/1AlAyat/20Sqayah/4Hsakani.html`
-- [ ] `ImamAli/1AlAyat/20Sqayah/5Other.html`
-- [ ] `ImamAli/1AlAyat/20Sqayah/Main55.html`
-- [ ] `ImamAli/1AlAyat/21ElYaseen.html`
-- [ ] `ImamAli/1AlAyat/22Saleh.html`
-- [ ] `ImamAli/1AlAyat/23Yqtref.html`
-- [ ] `ImamAli/1AlAyat/24Aeraf.html`
-- [ ] `ImamAli/1AlAyat/25Sael.html`
-- [ ] `ImamAli/1AlAyat/26Wedda.html`
-- [ ] `ImamAli/1AlAyat/27Amano/1ISM.html`
-- [ ] `ImamAli/1AlAyat/27Amano/2AbiHatam.html`
-- [ ] `ImamAli/1AlAyat/27Amano/3IbnAsaker.html`
-- [ ] `ImamAli/1AlAyat/27Amano/4KQ.html`
-- [ ] `ImamAli/1AlAyat/27Amano/5Hsakani.html`
-- [ ] `ImamAli/1AlAyat/27Amano/6Btreeq.html`
-- [ ] `ImamAli/1AlAyat/27Amano/7Other.html`
-- [ ] `ImamAli/1AlAyat/27Amano/Main56.html`
-- [ ] `ImamAli/1AlAyat/28Shahed/1Syooti.html`
-- [ ] `ImamAli/1AlAyat/28Shahed/2Shwkani.html`
-- [ ] `ImamAli/1AlAyat/28Shahed/3Muttaqi.html`
-- [ ] `ImamAli/1AlAyat/28Shahed/4Haskani.html`
-- [ ] `ImamAli/1AlAyat/28Shahed/5IbnAbielHadeed.html`
-- [ ] `ImamAli/1AlAyat/28Shahed/6Qndoozi.html`
-- [ ] `ImamAli/1AlAyat/28Shahed/7Other.html`
-- [ ] `ImamAli/1AlAyat/28Shahed/Main53.html`
-- [ ] `ImamAli/1AlAyat/29Ietsam.html`
-- [ ] `ImamAli/1AlAyat/30Dahar.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/1TN.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/2IbnHaban.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/3Nsaei.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/4IbnHajar.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/5Qrtobi.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/6Shwkani.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/7Syooti.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/8IbnKatheer.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/9IbnAbiShybah.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/10Tabari.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/11IbnelJawzi.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/12Mgrobi.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/13Koofi.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/14Qndoozi.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/15Hsakani.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/16Other.html`
-- [ ] `ImamAli/1AlAyat/31Najwa/Main91.html`
-- [ ] `ImamAli/1AlAyat/32Lahan.html`
-- [ ] `ImamAli/1AlAyat/33Wadhan.html`
-- [ ] `ImamAli/1AlAyat/34Serran.html`
-- [ ] `ImamAli/1AlAyat/35Kfa.html`
-- [ ] `ImamAli/1AlAyat/36Menhom.html`
-- [ ] `ImamAli/1AlAyat/37Sedq.html`
-- [ ] `ImamAli/1AlAyat/38Tooba.html`
-- [ ] `ImamAli/1AlAyat/39Srat.html`
-- [ ] `ImamAli/1AlAyat/Main44.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/1BM.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/2IbnHanbal.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/3Trmidhee.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/4Nesaei.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/5Byhaqi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/6IbnHebban.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/7Hakim.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/8Hythami.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/9IbnHajar.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/10Dhhabi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/11IbnAtheer.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/12Shami.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/13IbnAbiShaybah.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/14IbnKatheer.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/15Qrtobi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/16Syooti.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/17Tabari.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/18Tabarani.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/19IbnAsaker.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/20Hasakani.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/21Mossalhy.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/22Isbahani.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/23Mazzi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/24Ajori.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/25Qdamah.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/26Tahawi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/27Shwkani.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/28Baghdadi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/29IbnAlErabi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/30Doolabi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/31IbnOdai.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/32Oqylee.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/33IbnAbdelBer.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/34IbnDmshqi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/35Ayoob.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/36Byoomi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/37IbnAbielHadeed.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/38Zrindi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/39Qndoozi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/40Khwarzmi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/41Wahedi.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/42Other.html`
+- [x] `ImamAli/1AlAyat/1Ttheer/Main66.html`
+- [x] `ImamAli/1AlAyat/2Qorba/1Bokhari.html`
+- [x] `ImamAli/1AlAyat/2Qorba/2IT.html`
+- [x] `ImamAli/1AlAyat/2Qorba/3Hakim.html`
+- [x] `ImamAli/1AlAyat/2Qorba/4Hythami.html`
+- [x] `ImamAli/1AlAyat/2Qorba/5Qrtobi.html`
+- [x] `ImamAli/1AlAyat/2Qorba/6Syooti.html`
+- [x] `ImamAli/1AlAyat/2Qorba/7Tabari.html`
+- [x] `ImamAli/1AlAyat/2Qorba/8IbnKatheer.html`
+- [x] `ImamAli/1AlAyat/2Qorba/9Shwkani.html`
+- [x] `ImamAli/1AlAyat/2Qorba/10Tabarani.html`
+- [x] `ImamAli/1AlAyat/2Qorba/11Byhaqi.html`
+- [x] `ImamAli/1AlAyat/2Qorba/12Mannawi.html`
+- [x] `ImamAli/1AlAyat/2Qorba/13IbnSaad.html`
+- [x] `ImamAli/1AlAyat/2Qorba/14Hasakani.html`
+- [x] `ImamAli/1AlAyat/2Qorba/15Byoomi.html`
+- [x] `ImamAli/1AlAyat/2Qorba/16Nahas.html`
+- [x] `ImamAli/1AlAyat/2Qorba/17Mqreezi.html`
+- [x] `ImamAli/1AlAyat/2Qorba/18Qndoozi.html`
+- [x] `ImamAli/1AlAyat/2Qorba/19Zrindi.html`
+- [x] `ImamAli/1AlAyat/2Qorba/20Other.html`
+- [x] `ImamAli/1AlAyat/2Qorba/Main57.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/1MI.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/2Termedhee.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/3Hakim.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/4IbnHajar.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/5IbnKatheer.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/6Syooti.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/7Tabari.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/8AlRazi.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/9Shwkani.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/10Isbahani.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/11Ajori.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/12Hasakani.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/13Qndoozi.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/14Byoomi.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/15Wahdi.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/16Other.html`
+- [x] `ImamAli/1AlAyat/3Mbahala/Main67.html`
+- [x] `ImamAli/1AlAyat/4Mondher/1Syooti.html`
+- [x] `ImamAli/1AlAyat/4Mondher/2Tabari.html`
+- [x] `ImamAli/1AlAyat/4Mondher/3Tbarani.html`
+- [x] `ImamAli/1AlAyat/4Mondher/4IbnAsaker.html`
+- [x] `ImamAli/1AlAyat/4Mondher/5IbnErabi.html`
+- [x] `ImamAli/1AlAyat/4Mondher/6Hsakani.html`
+- [x] `ImamAli/1AlAyat/4Mondher/7Qndoozi.html`
+- [x] `ImamAli/1AlAyat/4Mondher/8Other.html`
+- [x] `ImamAli/1AlAyat/4Mondher/Main45.html`
+- [x] `ImamAli/1AlAyat/5Wander/1IbnHanbal.html`
+- [x] `ImamAli/1AlAyat/5Wander/2Muttaqi.html`
+- [x] `ImamAli/1AlAyat/5Wander/3Tabari.html`
+- [x] `ImamAli/1AlAyat/5Wander/4IbnKatheer.html`
+- [x] `ImamAli/1AlAyat/5Wander/5Hythami.html`
+- [x] `ImamAli/1AlAyat/5Wander/6IbnelDmashqi.html`
+- [x] `ImamAli/1AlAyat/5Wander/7IbnBtreeq.html`
+- [x] `ImamAli/1AlAyat/5Wander/8Qndoozi.html`
+- [x] `ImamAli/1AlAyat/5Wander/9Hsakani.html`
+- [x] `ImamAli/1AlAyat/5Wander/10Other.html`
+- [x] `ImamAli/1AlAyat/5Wander/Main47.html`
+- [x] `ImamAli/1AlAyat/6Motasadiq/1Tabari.html`
+- [x] `ImamAli/1AlAyat/6Motasadiq/2Syooti.html`
+- [x] `ImamAli/1AlAyat/6Motasadiq/3IbnKatheer.html`
+- [x] `ImamAli/1AlAyat/6Motasadiq/4Qrtobi.html`
+- [x] `ImamAli/1AlAyat/6Motasadiq/5IbnAbiHatam.html`
+- [x] `ImamAli/1AlAyat/6Motasadiq/6Other.html`
+- [x] `ImamAli/1AlAyat/6Motasadiq/Main46.html`
+- [x] `ImamAli/1AlAyat/7Khair/1Tabari.html`
+- [x] `ImamAli/1AlAyat/7Khair/2Syooti.html`
+- [x] `ImamAli/1AlAyat/7Khair/3Aaloosi.html`
+- [x] `ImamAli/1AlAyat/7Khair/4Shwkani.html`
+- [x] `ImamAli/1AlAyat/7Khair/5IbnHajar.html`
+- [x] `ImamAli/1AlAyat/7Khair/6IbnAsaker.html`
+- [x] `ImamAli/1AlAyat/7Khair/7Qndoozi.html`
+- [x] `ImamAli/1AlAyat/7Khair/8Khawarzmi.html`
+- [x] `ImamAli/1AlAyat/7Khair/9Hsakani.html`
+- [x] `ImamAli/1AlAyat/7Khair/10Other.html`
+- [x] `ImamAli/1AlAyat/7Khair/Main38.html`
+- [x] `ImamAli/1AlAyat/8Balegh.html`
+- [x] `ImamAli/1AlAyat/9Akmalt.html`
+- [x] `ImamAli/1AlAyat/10Sabqoon.html`
+- [x] `ImamAli/1AlAyat/11Yshri/1IbnHanbal.html`
+- [x] `ImamAli/1AlAyat/11Yshri/2Hakim.html`
+- [x] `ImamAli/1AlAyat/11Yshri/3HT.html`
+- [x] `ImamAli/1AlAyat/11Yshri/4IbnelDmashqi.html`
+- [x] `ImamAli/1AlAyat/11Yshri/5Hsakani.html`
+- [x] `ImamAli/1AlAyat/11Yshri/6IbnAbiElhadeed.html`
+- [x] `ImamAli/1AlAyat/11Yshri/7Other.html`
+- [x] `ImamAli/1AlAyat/11Yshri/Main51.html`
+- [x] `ImamAli/1AlAyat/12Ystoon/1Syooti.html`
+- [x] `ImamAli/1AlAyat/12Ystoon/2Tabari.html`
+- [x] `ImamAli/1AlAyat/12Ystoon/3IbnAsaker.html`
+- [x] `ImamAli/1AlAyat/12Ystoon/4Mazzi.html`
+- [x] `ImamAli/1AlAyat/12Ystoon/5IbnelDmashqi.html`
+- [x] `ImamAli/1AlAyat/12Ystoon/6Hasakani.html`
+- [x] `ImamAli/1AlAyat/12Ystoon/7IbnAbiElhadeed.html`
+- [x] `ImamAli/1AlAyat/12Ystoon/8Other.html`
+- [x] `ImamAli/1AlAyat/12Ystoon/Main52.html`
+- [x] `ImamAli/1AlAyat/13Ehtada.html`
+- [x] `ImamAli/1AlAyat/14Zekr.html`
+- [x] `ImamAli/1AlAyat/15Sadeqeen.html`
+- [x] `ImamAli/1AlAyat/16Wqfohom.html`
+- [x] `ImamAli/1AlAyat/17Khsman.html`
+- [x] `ImamAli/1AlAyat/18Othon/1Syooti.html`
+- [x] `ImamAli/1AlAyat/18Othon/2Tabari.html`
+- [x] `ImamAli/1AlAyat/18Othon/3IbnKatheer.html`
+- [x] `ImamAli/1AlAyat/18Othon/4Qrtobi.html`
+- [x] `ImamAli/1AlAyat/18Othon/5Shwkani.html`
+- [x] `ImamAli/1AlAyat/18Othon/6Muttaqi.html`
+- [x] `ImamAli/1AlAyat/18Othon/7IbnAsaker.html`
+- [x] `ImamAli/1AlAyat/18Othon/8Asbahani.html`
+- [x] `ImamAli/1AlAyat/18Othon/9Hsakani.html`
+- [x] `ImamAli/1AlAyat/18Othon/10Khwarzmi.html`
+- [x] `ImamAli/1AlAyat/18Othon/11Qndoozi.html`
+- [x] `ImamAli/1AlAyat/18Othon/12Other.html`
+- [x] `ImamAli/1AlAyat/18Othon/Main54.html`
+- [x] `ImamAli/1AlAyat/19Elm.html`
+- [x] `ImamAli/1AlAyat/20Sqayah/1Syooti.html`
+- [x] `ImamAli/1AlAyat/20Sqayah/2IbnKatheer.html`
+- [x] `ImamAli/1AlAyat/20Sqayah/3Tbari.html`
+- [x] `ImamAli/1AlAyat/20Sqayah/4Hsakani.html`
+- [x] `ImamAli/1AlAyat/20Sqayah/5Other.html`
+- [x] `ImamAli/1AlAyat/20Sqayah/Main55.html`
+- [x] `ImamAli/1AlAyat/21ElYaseen.html`
+- [x] `ImamAli/1AlAyat/22Saleh.html`
+- [x] `ImamAli/1AlAyat/23Yqtref.html`
+- [x] `ImamAli/1AlAyat/24Aeraf.html`
+- [x] `ImamAli/1AlAyat/25Sael.html`
+- [x] `ImamAli/1AlAyat/26Wedda.html`
+- [x] `ImamAli/1AlAyat/27Amano/1ISM.html`
+- [x] `ImamAli/1AlAyat/27Amano/2AbiHatam.html`
+- [x] `ImamAli/1AlAyat/27Amano/3IbnAsaker.html`
+- [x] `ImamAli/1AlAyat/27Amano/4KQ.html`
+- [x] `ImamAli/1AlAyat/27Amano/5Hsakani.html`
+- [x] `ImamAli/1AlAyat/27Amano/6Btreeq.html`
+- [x] `ImamAli/1AlAyat/27Amano/7Other.html`
+- [x] `ImamAli/1AlAyat/27Amano/Main56.html`
+- [x] `ImamAli/1AlAyat/28Shahed/1Syooti.html`
+- [x] `ImamAli/1AlAyat/28Shahed/2Shwkani.html`
+- [x] `ImamAli/1AlAyat/28Shahed/3Muttaqi.html`
+- [x] `ImamAli/1AlAyat/28Shahed/4Haskani.html`
+- [x] `ImamAli/1AlAyat/28Shahed/5IbnAbielHadeed.html`
+- [x] `ImamAli/1AlAyat/28Shahed/6Qndoozi.html`
+- [x] `ImamAli/1AlAyat/28Shahed/7Other.html`
+- [x] `ImamAli/1AlAyat/28Shahed/Main53.html`
+- [x] `ImamAli/1AlAyat/29Ietsam.html`
+- [x] `ImamAli/1AlAyat/30Dahar.html`
+- [x] `ImamAli/1AlAyat/31Najwa/1TN.html`
+- [x] `ImamAli/1AlAyat/31Najwa/2IbnHaban.html`
+- [x] `ImamAli/1AlAyat/31Najwa/3Nsaei.html`
+- [x] `ImamAli/1AlAyat/31Najwa/4IbnHajar.html`
+- [x] `ImamAli/1AlAyat/31Najwa/5Qrtobi.html`
+- [x] `ImamAli/1AlAyat/31Najwa/6Shwkani.html`
+- [x] `ImamAli/1AlAyat/31Najwa/7Syooti.html`
+- [x] `ImamAli/1AlAyat/31Najwa/8IbnKatheer.html`
+- [x] `ImamAli/1AlAyat/31Najwa/9IbnAbiShybah.html`
+- [x] `ImamAli/1AlAyat/31Najwa/10Tabari.html`
+- [x] `ImamAli/1AlAyat/31Najwa/11IbnelJawzi.html`
+- [x] `ImamAli/1AlAyat/31Najwa/12Mgrobi.html`
+- [x] `ImamAli/1AlAyat/31Najwa/13Koofi.html`
+- [x] `ImamAli/1AlAyat/31Najwa/14Qndoozi.html`
+- [x] `ImamAli/1AlAyat/31Najwa/15Hsakani.html`
+- [x] `ImamAli/1AlAyat/31Najwa/16Other.html`
+- [x] `ImamAli/1AlAyat/31Najwa/Main91.html`
+- [x] `ImamAli/1AlAyat/32Lahan.html`
+- [x] `ImamAli/1AlAyat/33Wadhan.html`
+- [x] `ImamAli/1AlAyat/34Serran.html`
+- [x] `ImamAli/1AlAyat/35Kfa.html`
+- [x] `ImamAli/1AlAyat/36Menhom.html`
+- [x] `ImamAli/1AlAyat/37Sedq.html`
+- [x] `ImamAli/1AlAyat/38Tooba.html`
+- [x] `ImamAli/1AlAyat/39Srat.html`
+- [x] `ImamAli/1AlAyat/Main44.html`
 - [ ] `ImamAli/2Mwlah/1Bukhari.html`
 - [ ] `ImamAli/2Mwlah/2bnHanbal.html`
 - [ ] `ImamAli/2Mwlah/3Trmdhee.html`
