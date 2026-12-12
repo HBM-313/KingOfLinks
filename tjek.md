@@ -1000,86 +1000,86 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `ImamHasan/10Estshhadoh/Main83.html`
 - [x] `ImamHasan/Main126.html`
 
-### ImamHussain — 0/78
+### ImamHussain — 78/78
 
-- [ ] `ImamHussain/1Hob.html`
-- [ ] `ImamHussain/2Tdleel.html`
-- [ ] `ImamHussain/3Ryhana.html`
-- [ ] `ImamHussain/4Syed/1IbnHanbal.html`
-- [ ] `ImamHussain/4Syed/2Trmethee.html`
-- [ ] `ImamHussain/4Syed/3II.html`
-- [ ] `ImamHussain/4Syed/4Hakim.html`
-- [ ] `ImamHussain/4Syed/5Hythami.html`
-- [ ] `ImamHussain/4Syed/6Nsaei.html`
-- [ ] `ImamHussain/4Syed/7IbnAbiShybah.html`
-- [ ] `ImamHussain/4Syed/8IbnHajar.html`
-- [ ] `ImamHussain/4Syed/9Tabarani.html`
-- [ ] `ImamHussain/4Syed/10Tabari.html`
-- [ ] `ImamHussain/4Syed/11Muttaqi.html`
-- [ ] `ImamHussain/4Syed/12Isbahani.html`
-- [ ] `ImamHussain/4Syed/13Ajori.html`
-- [ ] `ImamHussain/4Syed/14Ibnalerabi.html`
-- [ ] `ImamHussain/4Syed/15Ajlooni.html`
-- [ ] `ImamHussain/4Syed/16IbnAsaker.html`
-- [ ] `ImamHussain/4Syed/17Ibnodai.html`
-- [ ] `ImamHussain/4Syed/18Khateeb.html`
-- [ ] `ImamHussain/4Syed/19Qndoozi.html`
-- [ ] `ImamHussain/4Syed/20Other.html`
-- [ ] `ImamHussain/4Syed/Main111.html`
-- [ ] `ImamHussain/5Shabah.html`
-- [ ] `ImamHussain/6Yndhor.html`
-- [ ] `ImamHussain/7Yodhy.html`
-- [ ] `ImamHussain/8Fadhel.html`
-- [ ] `ImamHussain/9Estshhadoh/1IbnHanbal.html`
-- [ ] `ImamHussain/9Estshhadoh/2TH.html`
-- [ ] `ImamHussain/9Estshhadoh/3Hythami.html`
-- [ ] `ImamHussain/9Estshhadoh/4AI.html`
-- [ ] `ImamHussain/9Estshhadoh/5IbnHajar.html`
-- [ ] `ImamHussain/9Estshhadoh/6Dhabi.html`
-- [ ] `ImamHussain/9Estshhadoh/7Tabari.html`
-- [ ] `ImamHussain/9Estshhadoh/8Tbarani.html`
-- [ ] `ImamHussain/9Estshhadoh/9IbnAbiShaibah.html`
-- [ ] `ImamHussain/9Estshhadoh/10AbuYala.html`
-- [ ] `ImamHussain/9Estshhadoh/11IbnAbiAsim.html`
-- [ ] `ImamHussain/9Estshhadoh/12IbnKatheer.html`
-- [ ] `ImamHussain/9Estshhadoh/13Isbahani.html`
-- [ ] `ImamHussain/9Estshhadoh/14Byhaqi.html`
-- [ ] `ImamHussain/9Estshhadoh/15Muttaqi.html`
-- [ ] `ImamHussain/9Estshhadoh/16Ajori.html`
-- [ ] `ImamHussain/9Estshhadoh/17Almazzi.html`
-- [ ] `ImamHussain/9Estshhadoh/18AlSalhi.html`
-- [ ] `ImamHussain/9Estshhadoh/19IbnAsaker.html`
-- [ ] `ImamHussain/9Estshhadoh/20AlKassi.html`
-- [ ] `ImamHussain/9Estshhadoh/21Other.html`
-- [ ] `ImamHussain/9Estshhadoh/Main1.html`
-- [ ] `ImamHussain/10NawhelJen/1II.html`
-- [ ] `ImamHussain/10NawhelJen/2Hythami.html`
-- [ ] `ImamHussain/10NawhelJen/3IbnAbiAsim.html`
-- [ ] `ImamHussain/10NawhelJen/4IbnKatheer.html`
-- [ ] `ImamHussain/10NawhelJen/5Isbahani.html`
-- [ ] `ImamHussain/10NawhelJen/6Tbarani.html`
-- [ ] `ImamHussain/10NawhelJen/7IbnAsaker.html`
-- [ ] `ImamHussain/10NawhelJen/8IbnAbiEldonyah.html`
-- [ ] `ImamHussain/10NawhelJen/9Ajori.html`
-- [ ] `ImamHussain/10NawhelJen/10Shami.html`
-- [ ] `ImamHussain/10NawhelJen/11Other.html`
-- [ ] `ImamHussain/10NawhelJen/Main87.html`
-- [ ] `ImamHussain/11Kramat/1IH.html`
-- [ ] `ImamHussain/11Kramat/2Tabarani.html`
-- [ ] `ImamHussain/11Kramat/3Tabari.html`
-- [ ] `ImamHussain/11Kramat/4IbnAbiShybah.html`
-- [ ] `ImamHussain/11Kramat/5Byhaqi.html`
-- [ ] `ImamHussain/11Kramat/6Mazzi.html`
-- [ ] `ImamHussain/11Kramat/7Isbahani.html`
-- [ ] `ImamHussain/11Kramat/8IbnAsaker.html`
-- [ ] `ImamHussain/11Kramat/9Ajori.html`
-- [ ] `ImamHussain/11Kramat/10Shami.html`
-- [ ] `ImamHussain/11Kramat/11IbnAbielDonya.html`
-- [ ] `ImamHussain/11Kramat/12Other.html`
-- [ ] `ImamHussain/11Kramat/Main84.html`
-- [ ] `ImamHussain/12Inzel.html`
-- [ ] `ImamHussain/13Ynsorh.html`
-- [ ] `ImamHussain/Main127.html`
+- [x] `ImamHussain/1Hob.html`
+- [x] `ImamHussain/2Tdleel.html`
+- [x] `ImamHussain/3Ryhana.html`
+- [x] `ImamHussain/4Syed/1IbnHanbal.html`
+- [x] `ImamHussain/4Syed/2Trmethee.html`
+- [x] `ImamHussain/4Syed/3II.html`
+- [x] `ImamHussain/4Syed/4Hakim.html`
+- [x] `ImamHussain/4Syed/5Hythami.html`
+- [x] `ImamHussain/4Syed/6Nsaei.html`
+- [x] `ImamHussain/4Syed/7IbnAbiShybah.html`
+- [x] `ImamHussain/4Syed/8IbnHajar.html`
+- [x] `ImamHussain/4Syed/9Tabarani.html`
+- [x] `ImamHussain/4Syed/10Tabari.html`
+- [x] `ImamHussain/4Syed/11Muttaqi.html`
+- [x] `ImamHussain/4Syed/12Isbahani.html`
+- [x] `ImamHussain/4Syed/13Ajori.html`
+- [x] `ImamHussain/4Syed/14Ibnalerabi.html`
+- [x] `ImamHussain/4Syed/15Ajlooni.html`
+- [x] `ImamHussain/4Syed/16IbnAsaker.html`
+- [x] `ImamHussain/4Syed/17Ibnodai.html`
+- [x] `ImamHussain/4Syed/18Khateeb.html`
+- [x] `ImamHussain/4Syed/19Qndoozi.html`
+- [x] `ImamHussain/4Syed/20Other.html`
+- [x] `ImamHussain/4Syed/Main111.html`
+- [x] `ImamHussain/5Shabah.html`
+- [x] `ImamHussain/6Yndhor.html`
+- [x] `ImamHussain/7Yodhy.html`
+- [x] `ImamHussain/8Fadhel.html`
+- [x] `ImamHussain/9Estshhadoh/1IbnHanbal.html`
+- [x] `ImamHussain/9Estshhadoh/2TH.html`
+- [x] `ImamHussain/9Estshhadoh/3Hythami.html`
+- [x] `ImamHussain/9Estshhadoh/4AI.html`
+- [x] `ImamHussain/9Estshhadoh/5IbnHajar.html`
+- [x] `ImamHussain/9Estshhadoh/6Dhabi.html`
+- [x] `ImamHussain/9Estshhadoh/7Tabari.html`
+- [x] `ImamHussain/9Estshhadoh/8Tbarani.html`
+- [x] `ImamHussain/9Estshhadoh/9IbnAbiShaibah.html`
+- [x] `ImamHussain/9Estshhadoh/10AbuYala.html`
+- [x] `ImamHussain/9Estshhadoh/11IbnAbiAsim.html`
+- [x] `ImamHussain/9Estshhadoh/12IbnKatheer.html`
+- [x] `ImamHussain/9Estshhadoh/13Isbahani.html`
+- [x] `ImamHussain/9Estshhadoh/14Byhaqi.html`
+- [x] `ImamHussain/9Estshhadoh/15Muttaqi.html`
+- [x] `ImamHussain/9Estshhadoh/16Ajori.html`
+- [x] `ImamHussain/9Estshhadoh/17Almazzi.html`
+- [x] `ImamHussain/9Estshhadoh/18AlSalhi.html`
+- [x] `ImamHussain/9Estshhadoh/19IbnAsaker.html`
+- [x] `ImamHussain/9Estshhadoh/20AlKassi.html`
+- [x] `ImamHussain/9Estshhadoh/21Other.html`
+- [x] `ImamHussain/9Estshhadoh/Main1.html`
+- [x] `ImamHussain/10NawhelJen/1II.html`
+- [x] `ImamHussain/10NawhelJen/2Hythami.html`
+- [x] `ImamHussain/10NawhelJen/3IbnAbiAsim.html`
+- [x] `ImamHussain/10NawhelJen/4IbnKatheer.html`
+- [x] `ImamHussain/10NawhelJen/5Isbahani.html`
+- [x] `ImamHussain/10NawhelJen/6Tbarani.html`
+- [x] `ImamHussain/10NawhelJen/7IbnAsaker.html`
+- [x] `ImamHussain/10NawhelJen/8IbnAbiEldonyah.html`
+- [x] `ImamHussain/10NawhelJen/9Ajori.html`
+- [x] `ImamHussain/10NawhelJen/10Shami.html`
+- [x] `ImamHussain/10NawhelJen/11Other.html`
+- [x] `ImamHussain/10NawhelJen/Main87.html`
+- [x] `ImamHussain/11Kramat/1IH.html`
+- [x] `ImamHussain/11Kramat/2Tabarani.html`
+- [x] `ImamHussain/11Kramat/3Tabari.html`
+- [x] `ImamHussain/11Kramat/4IbnAbiShybah.html`
+- [x] `ImamHussain/11Kramat/5Byhaqi.html`
+- [x] `ImamHussain/11Kramat/6Mazzi.html`
+- [x] `ImamHussain/11Kramat/7Isbahani.html`
+- [x] `ImamHussain/11Kramat/8IbnAsaker.html`
+- [x] `ImamHussain/11Kramat/9Ajori.html`
+- [x] `ImamHussain/11Kramat/10Shami.html`
+- [x] `ImamHussain/11Kramat/11IbnAbielDonya.html`
+- [x] `ImamHussain/11Kramat/12Other.html`
+- [x] `ImamHussain/11Kramat/Main84.html`
+- [x] `ImamHussain/12Inzel.html`
+- [x] `ImamHussain/13Ynsorh.html`
+- [x] `ImamHussain/Main127.html`
 
 ### ImamMahdi — 0/37
 
