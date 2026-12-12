@@ -1169,7 +1169,7 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `Bhooth/21Dafa.html`
 - [x] `Bhooth/Main20.html`
 
-### ImamAli — 214/712
+### ImamAli — 264/712
 
 - [x] `ImamAli/1AlAyat/1Ttheer/1BM.html`
 - [x] `ImamAli/1AlAyat/1Ttheer/2IbnHanbal.html`
@@ -1385,56 +1385,56 @@ Denne fil er den løbende statusliste for sitemap-siderne.
 - [x] `ImamAli/1AlAyat/38Tooba.html`
 - [x] `ImamAli/1AlAyat/39Srat.html`
 - [x] `ImamAli/1AlAyat/Main44.html`
-- [ ] `ImamAli/2Mwlah/1Bukhari.html`
-- [ ] `ImamAli/2Mwlah/2bnHanbal.html`
-- [ ] `ImamAli/2Mwlah/3Trmdhee.html`
-- [ ] `ImamAli/2Mwlah/4IbnMajah.html`
-- [ ] `ImamAli/2Mwlah/5Hakim.html`
-- [ ] `ImamAli/2Mwlah/6Hythami.html`
-- [ ] `ImamAli/2Mwlah/7Nsaei.html`
-- [ ] `ImamAli/2Mwlah/8Tyalisi.html`
-- [ ] `ImamAli/2Mwlah/9AbeYalah.html`
-- [ ] `ImamAli/2Mwlah/10IbnAbiAsim.html`
-- [ ] `ImamAli/2Mwlah/11IbnHajar.html`
-- [ ] `ImamAli/2Mwlah/12IbnAbiShaybah.html`
-- [ ] `ImamAli/2Mwlah/13IbnHebban.html`
-- [ ] `ImamAli/2Mwlah/14IbnelAtheer.html`
-- [ ] `ImamAli/2Mwlah/15Isbahani.html`
-- [ ] `ImamAli/2Mwlah/16Muttaqi.html`
-- [ ] `ImamAli/2Mwlah/17IbnAsaker.html`
-- [ ] `ImamAli/2Mwlah/18Tbarani.html`
-- [ ] `ImamAli/2Mwlah/19Dhabi.html`
-- [ ] `ImamAli/2Mwlah/20Byhaqi.html`
-- [ ] `ImamAli/2Mwlah/21IbnKatheer.html`
-- [ ] `ImamAli/2Mwlah/22Baghdadi.html`
-- [ ] `ImamAli/2Mwlah/23Manawi.html`
-- [ ] `ImamAli/2Mwlah/24Syooti.html`
-- [ ] `ImamAli/2Mwlah/25IbnOdai.html`
-- [ ] `ImamAli/2Mwlah/26Tahawi.html`
-- [ ] `ImamAli/2Mwlah/27Ajori.html`
-- [ ] `ImamAli/2Mwlah/28IbnAlErabi.html`
-- [ ] `ImamAli/2Mwlah/29IbnelMuqri.html`
-- [ ] `ImamAli/2Mwlah/30Khallal.html`
-- [ ] `ImamAli/2Mwlah/31Shashi.html`
-- [ ] `ImamAli/2Mwlah/32Bazzar.html`
-- [ ] `ImamAli/2Mwlah/33Tabari.html`
-- [ ] `ImamAli/2Mwlah/34Khwarzmi.html`
-- [ ] `ImamAli/2Mwlah/35Doolabi.html`
-- [ ] `ImamAli/2Mwlah/36Aldarqtni.html`
-- [ ] `ImamAli/2Mwlah/37IbnShaheen.html`
-- [ ] `ImamAli/2Mwlah/38Jafar.html`
-- [ ] `ImamAli/2Mwlah/39Mazzi.html`
-- [ ] `ImamAli/2Mwlah/40Mhameli.html`
-- [ ] `ImamAli/2Mwlah/41Lalkaei.html`
-- [ ] `ImamAli/2Mwlah/42Qndoozi.html`
-- [ ] `ImamAli/2Mwlah/43Shafee.html`
-- [ ] `ImamAli/2Mwlah/44Zrindi.html`
-- [ ] `ImamAli/2Mwlah/45Hasakani.html`
-- [ ] `ImamAli/2Mwlah/46Shami.html`
-- [ ] `ImamAli/2Mwlah/47IbnAbielHadeed.html`
-- [ ] `ImamAli/2Mwlah/48Other.html`
-- [ ] `ImamAli/2Mwlah/49Shiah.html`
-- [ ] `ImamAli/2Mwlah/Main24.html`
+- [x] `ImamAli/2Mwlah/1Bukhari.html`
+- [x] `ImamAli/2Mwlah/2bnHanbal.html`
+- [x] `ImamAli/2Mwlah/3Trmdhee.html`
+- [x] `ImamAli/2Mwlah/4IbnMajah.html`
+- [x] `ImamAli/2Mwlah/5Hakim.html`
+- [x] `ImamAli/2Mwlah/6Hythami.html`
+- [x] `ImamAli/2Mwlah/7Nsaei.html`
+- [x] `ImamAli/2Mwlah/8Tyalisi.html`
+- [x] `ImamAli/2Mwlah/9AbeYalah.html`
+- [x] `ImamAli/2Mwlah/10IbnAbiAsim.html`
+- [x] `ImamAli/2Mwlah/11IbnHajar.html`
+- [x] `ImamAli/2Mwlah/12IbnAbiShaybah.html`
+- [x] `ImamAli/2Mwlah/13IbnHebban.html`
+- [x] `ImamAli/2Mwlah/14IbnelAtheer.html`
+- [x] `ImamAli/2Mwlah/15Isbahani.html`
+- [x] `ImamAli/2Mwlah/16Muttaqi.html`
+- [x] `ImamAli/2Mwlah/17IbnAsaker.html`
+- [x] `ImamAli/2Mwlah/18Tbarani.html`
+- [x] `ImamAli/2Mwlah/19Dhabi.html`
+- [x] `ImamAli/2Mwlah/20Byhaqi.html`
+- [x] `ImamAli/2Mwlah/21IbnKatheer.html`
+- [x] `ImamAli/2Mwlah/22Baghdadi.html`
+- [x] `ImamAli/2Mwlah/23Manawi.html`
+- [x] `ImamAli/2Mwlah/24Syooti.html`
+- [x] `ImamAli/2Mwlah/25IbnOdai.html`
+- [x] `ImamAli/2Mwlah/26Tahawi.html`
+- [x] `ImamAli/2Mwlah/27Ajori.html`
+- [x] `ImamAli/2Mwlah/28IbnAlErabi.html`
+- [x] `ImamAli/2Mwlah/29IbnelMuqri.html`
+- [x] `ImamAli/2Mwlah/30Khallal.html`
+- [x] `ImamAli/2Mwlah/31Shashi.html`
+- [x] `ImamAli/2Mwlah/32Bazzar.html`
+- [x] `ImamAli/2Mwlah/33Tabari.html`
+- [x] `ImamAli/2Mwlah/34Khwarzmi.html`
+- [x] `ImamAli/2Mwlah/35Doolabi.html`
+- [x] `ImamAli/2Mwlah/36Aldarqtni.html`
+- [x] `ImamAli/2Mwlah/37IbnShaheen.html`
+- [x] `ImamAli/2Mwlah/38Jafar.html`
+- [x] `ImamAli/2Mwlah/39Mazzi.html`
+- [x] `ImamAli/2Mwlah/40Mhameli.html`
+- [x] `ImamAli/2Mwlah/41Lalkaei.html`
+- [x] `ImamAli/2Mwlah/42Qndoozi.html`
+- [x] `ImamAli/2Mwlah/43Shafee.html`
+- [x] `ImamAli/2Mwlah/44Zrindi.html`
+- [x] `ImamAli/2Mwlah/45Hasakani.html`
+- [x] `ImamAli/2Mwlah/46Shami.html`
+- [x] `ImamAli/2Mwlah/47IbnAbielHadeed.html`
+- [x] `ImamAli/2Mwlah/48Other.html`
+- [x] `ImamAli/2Mwlah/49Shiah.html`
+- [x] `ImamAli/2Mwlah/Main24.html`
 - [ ] `ImamAli/3Malhaq/1Hakim.html`
 - [ ] `ImamAli/3Malhaq/2Hythami.html`
 - [ ] `ImamAli/3Malhaq/3Tabarani.html`
